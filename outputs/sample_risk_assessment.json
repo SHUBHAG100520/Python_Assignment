@@ -1,0 +1,32 @@
+[
+  {
+    "name": "Demand Variability",
+    "evidence": "Management references macroeconomic and pricing uncertainty.",
+    "likelihood": 3,
+    "impact": 4,
+    "mitigations": [
+      "Pricing flexibility",
+      "Cost control initiatives"
+    ]
+  },
+  {
+    "name": "Supply Chain Disruptions",
+    "evidence": "Continued mention of logistics and component constraints.",
+    "likelihood": 2,
+    "impact": 4,
+    "mitigations": [
+      "Supplier diversification",
+      "Inventory buffers"
+    ]
+  },
+  {
+    "name": "Regulatory/Autonomy Approval",
+    "evidence": "Autonomy features dependent on region-specific approvals.",
+    "likelihood": 3,
+    "impact": 5,
+    "mitigations": [
+      "Staged rollouts",
+      "Compliance engagement"
+    ]
+  }
+]

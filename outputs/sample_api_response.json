@@ -1,0 +1,6 @@
+{
+  "status": "success",
+  "query": "Extract KPIs and summarize highlights/lowlights",
+  "analysis": "{\n  \"company\": \"Tesla, Inc.\",\n  \"period\": \"Q2 2025\",\n  \"kpis\": {\n    \"revenue\": \"Not found\",\n    \"operating_income\": \"Not found\",\n    \"net_income\": \"Not found\",\n    \"eps\": \"Not found\"\n  },\n  \"highlights\": [\n    \"Expanded production capacity noted in the update\",\n    \"Improved energy storage deployments indicated\"\n  ],\n  \"lowlights\": [\n    \"Automotive margin pressure referenced\",\n    \"FX and pricing headwinds mentioned\"\n  ],\n  \"guidance\": [\n    \"Management reiterates long\u2011term volume growth focus\",\n    \"Capex to remain elevated for platform upgrades\"\n  ],\n  \"risks\": [\n    \"Macroeconomic demand variability\",\n    \"Supply chain and regulatory dependencies\"\n  ],\n  \"notes\": [\n    \"This is a sample; actual values come from the uploaded PDF\",\n    \"Missing KPIs are marked as Not found\"\n  ]\n}",
+  "file_processed": "sample.pdf"
+}
